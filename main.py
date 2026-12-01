@@ -6,6 +6,10 @@ num2 = int(second)
 
 result = num1 + num2
 result2 = num1 - num2
+result3 = num1 * num3
 
-print("Sum: ", result)
+
+print("Sum : ", result)
 print("Diff: ", result2)
+print("Mul: ", result3)
+
